@@ -14,27 +14,22 @@
   "unity_android_game_id": "6005101",
   "unity_ios_game_id": "6005100",
   "unity_test_mode": false,
-
   "admob_android_interstitial_id": "ca-app-pub-2496438872141320/9569666934",
   "admob_android_rewarded_id": "ca-app-pub-2496438872141320/1475554498",
   "admob_ios_interstitial_id": "ca-app-pub-2496438872141320/6930392894",
   "admob_ios_rewarded_id": "ca-app-pub-2496438872141320/7798224183",
-
   "unity_android_interstitial_id": "Interstitial_Android",
   "unity_android_rewarded_id": "Rewarded_Android",
   "unity_ios_interstitial_id": "Interstitial_iOS",
   "unity_ios_rewarded_id": "Rewarded_iOS",
-
-  "admob_android_banner_id": "ca-app-pub-3940256099942544/9214589741",
+  "admob_android_banner_id": "ca-app-pub-2496438872141320/4904577278",
   "admob_ios_banner_id": "ca-app-pub-3940256099942544/2435281174",
-  "unity_android_banner_id": "Banner_Android",
+  "unity_android_banner_id": "ID_Super_Ball_Banner_Ad_Android",
   "unity_ios_banner_id": "Banner_iOS",
-
   "load_timeout_seconds": 30,
   "retry_base_seconds": 5,
   "retry_max_seconds": 180,
   "ad_expiry_minutes": 55,
-
   "interstitial_min_interval_seconds": 120,
   "interstitial_session_start_delay_seconds": 90,
   "interstitial_session_cap": 8,
@@ -43,15 +38,12 @@
   "interstitial_every_n_levels": 2,
   "interstitial_notice_seconds": 1.2,
   "interstitial_max_wait_seconds": 2.5,
-
   "banner_enabled": true,
   "banner_disabled_screens": [],
   "max_ad_content_rating": "",
   "test_device_ids": [],
-
   "log_ad_impression_event": true,
   "analytics_funnel_events": true,
-
   "placements": [
     {
       "id": "Free_Rewards_Rewarded",
@@ -78,7 +70,7 @@
       "id": "CHEST_TIME_SKIP_REWARDED",
       "enabled": true,
       "format": "rewarded",
-      "frequency_cap_seconds": 10,
+      "frequency_cap_seconds": 5,
       "daily_cap": 0
     },
     {
