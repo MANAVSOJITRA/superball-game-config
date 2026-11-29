@@ -1,6 +1,6 @@
 {
   "config_version": 2,
-  "master_enabled": false,
+  "master_enabled": true,
   "active_provider": "unity",
   "privacy_policy_url": "https://doodoogames08.blogspot.com/2025/01/privacy-policy.html",
   "terms_of_use_url": "https://doodoogames08.blogspot.com/2025/01/terms-of-use.html",
