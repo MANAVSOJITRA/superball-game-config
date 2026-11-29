@@ -1,7 +1,7 @@
 {
   "config_version": 2,
   "master_enabled": true,
-  "active_provider": "unity",
+  "active_provider": "admob",
   "privacy_policy_url": "https://doodoogames08.blogspot.com/2025/01/privacy-policy.html",
   "terms_of_use_url": "https://doodoogames08.blogspot.com/2025/01/terms-of-use.html",
   "minimum_required_version": "1.0.13",
