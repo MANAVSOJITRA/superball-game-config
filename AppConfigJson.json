@@ -24,7 +24,7 @@
   "unity_ios_rewarded_id": "Rewarded_iOS",
   "admob_android_banner_id": "ca-app-pub-2496438872141320/4904577278",
   "admob_ios_banner_id": "ca-app-pub-3940256099942544/2435281174",
-  "unity_android_banner_id": "ID_Super_Ball_Banner_Ad_Android",
+  "unity_android_banner_id": "unity_android_banner_id",
   "unity_ios_banner_id": "Banner_iOS",
   "load_timeout_seconds": 30,
   "retry_base_seconds": 5,
