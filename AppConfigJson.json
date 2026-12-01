@@ -1,5 +1,5 @@
 {
-  "config_version": 2,
+  "config_version": 3,
   "master_enabled": true,
   "active_provider": "unity",
   "privacy_policy_url": "https://doodoogames08.blogspot.com/2025/01/privacy-policy.html",
@@ -34,7 +34,8 @@
   "interstitial_session_start_delay_seconds": 90,
   "interstitial_session_cap": 8,
   "interstitial_after_rewarded_cooldown_seconds": 60,
-  "interstitial_first_level": 5,
+  "ad_free_first_levels": 5,
+  "interstitial_first_level": 7,
   "interstitial_every_n_levels": 2,
   "interstitial_notice_seconds": 1.2,
   "interstitial_max_wait_seconds": 2.5,
