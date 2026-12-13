@@ -50,7 +50,7 @@
   ],
   "coin_multiplier_min_base_coins": 20,
   "interstitial_after_multiplier_skip": true,
-  "interstitial_every_n_levels_if_watching": 3,
+  "interstitial_every_n_levels_if_watching": 0,
   "interstitial_notice_seconds": 1.2,
   "interstitial_max_wait_seconds": 2.5,
   "banner_enabled": true,
