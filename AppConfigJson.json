@@ -50,7 +50,7 @@
   ],
   "coin_multiplier_min_base_coins": 20,
   "interstitial_after_multiplier_skip": true,
-  "interstitial_every_n_levels_if_watching": 0,
+  "interstitial_every_n_levels_if_watching": 3,
   "interstitial_notice_seconds": 1.2,
   "interstitial_max_wait_seconds": 2.5,
   "banner_enabled": true,
@@ -73,6 +73,10 @@
   "analytics_performance_events": true,
   "analytics_user_properties": true,
   "analytics_low_fps_threshold": 25,
+  "minigame_offer_enabled": true,
+  "level_end_offer_order": "multiplier,hitreward,multiplier,claw",
+  "minigame_offer_hitreward_intro_level": 5,
+  "minigame_offer_claw_intro_level": 6,
   "placements": [
     {
       "id": "Free_Rewards_Rewarded",
