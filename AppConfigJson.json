@@ -35,10 +35,31 @@
   "interstitial_session_cap": 8,
   "interstitial_after_rewarded_cooldown_seconds": 60,
   "ad_free_first_levels": 5,
-  "interstitial_first_level": 7,
+  "interstitial_first_level": 8,
   "interstitial_every_n_levels": 2,
   "interstitial_notice_seconds": 1.2,
   "interstitial_max_wait_seconds": 2.5,
+  "coin_multiplier_first_level": 2,
+  "minigame_offer_enabled": true,
+  "level_end_offer_order": "multiplier,hitreward,multiplier,claw",
+  "minigame_offer_hitreward_intro_level": 7,
+  "minigame_offer_claw_intro_level": 11,
+  "coin_multiplier_first_free": true,
+  "laser_free_until_level": 7,
+  "booster_panel_first_level": 10,
+  "booster_panel_first_gift": 1,
+  "progress_chest_first_level": 7,
+  "unlock_daily_reward_level": 6,
+  "unlock_hitreward_level": 8,
+  "unlock_claw_level": 12,
+  "unlock_shop_level": 10,
+  "unlock_inventory_level": 12,
+  "shop_unlock_gift_coins": 100,
+  "inventory_unlock_gift_coins": 0,
+  "inventory_unlock_gift_paddle": "Default_2",
+  "free_revives": 2,
+  "guided_coin_revive_max_level": 10,
+  "play_games_prompt_level": 6,
   "banner_enabled": true,
   "banner_disabled_screens": [],
   "max_ad_content_rating": "",
@@ -61,7 +82,7 @@
   "analytics_low_fps_threshold": 25,
   "analytics_review_events": true,
   "review_enabled": true,
-  "review_min_level": 4,
+  "review_min_level": 9,
   "review_max_asks": 3,
   "review_cooldown_levels": 6,
   "review_cooldown_hours": 48,
@@ -82,82 +103,16 @@
   "feedback_enabled": true,
   "feedback_email": "sojitramanav20@gmail.com",
   "placements": [
-    {
-      "id": "Free_Rewards_Rewarded",
-      "enabled": true,
-      "format": "rewarded",
-      "frequency_cap_seconds": 20,
-      "daily_cap": 0
-    },
-    {
-      "id": "MINIGAMES_HITREWARDS_REWARDED",
-      "enabled": true,
-      "format": "rewarded",
-      "frequency_cap_seconds": 10,
-      "daily_cap": 0
-    },
-    {
-      "id": "MINIGAMES_CLAWMACHINE_REWARDED",
-      "enabled": true,
-      "format": "rewarded",
-      "frequency_cap_seconds": 10,
-      "daily_cap": 0
-    },
-    {
-      "id": "CHEST_TIME_SKIP_REWARDED",
-      "enabled": true,
-      "format": "rewarded",
-      "frequency_cap_seconds": 5,
-      "daily_cap": 0
-    },
-    {
-      "id": "GET_MORE_LIFE_REWARDED",
-      "enabled": true,
-      "format": "rewarded",
-      "frequency_cap_seconds": 5,
-      "daily_cap": 0
-    },
-    {
-      "id": "BOOSTER_PURCHASE_REWARDED",
-      "enabled": true,
-      "format": "rewarded",
-      "frequency_cap_seconds": 5,
-      "daily_cap": 0
-    },
-    {
-      "id": "LASER_BOOSTER_REWARDED",
-      "enabled": true,
-      "format": "rewarded",
-      "frequency_cap_seconds": 0,
-      "daily_cap": 0
-    },
-    {
-      "id": "LEVEL_COIN_MULTIPLIER_REWARDED",
-      "enabled": true,
-      "format": "rewarded",
-      "frequency_cap_seconds": 0,
-      "daily_cap": 0
-    },
-    {
-      "id": "level_complete_interstitial",
-      "enabled": true,
-      "format": "interstitial",
-      "frequency_cap_seconds": 0,
-      "daily_cap": 25
-    },
-    {
-      "id": "level_failed_interstitial",
-      "enabled": true,
-      "format": "interstitial",
-      "frequency_cap_seconds": 0,
-      "daily_cap": 10
-    },
-    {
-      "id": "game_to_home_interstitial",
-      "enabled": true,
-      "format": "interstitial",
-      "frequency_cap_seconds": 0,
-      "daily_cap": 10
-    }
+    { "id": "Free_Rewards_Rewarded", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 20, "daily_cap": 0 },
+    { "id": "MINIGAMES_HITREWARDS_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 10, "daily_cap": 0 },
+    { "id": "MINIGAMES_CLAWMACHINE_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 10, "daily_cap": 0 },
+    { "id": "CHEST_TIME_SKIP_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 5, "daily_cap": 0 },
+    { "id": "GET_MORE_LIFE_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 5, "daily_cap": 0 },
+    { "id": "BOOSTER_PURCHASE_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 5, "daily_cap": 0 },
+    { "id": "LASER_BOOSTER_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 0, "daily_cap": 0 },
+    { "id": "LEVEL_COIN_MULTIPLIER_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 0, "daily_cap": 0 },
+    { "id": "level_complete_interstitial", "enabled": true, "format": "interstitial", "frequency_cap_seconds": 0, "daily_cap": 25 },
+    { "id": "level_failed_interstitial", "enabled": true, "format": "interstitial", "frequency_cap_seconds": 0, "daily_cap": 10 },
+    { "id": "game_to_home_interstitial", "enabled": true, "format": "interstitial", "frequency_cap_seconds": 0, "daily_cap": 10 }
   ]
 }
