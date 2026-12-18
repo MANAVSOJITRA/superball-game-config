@@ -45,7 +45,7 @@
   "minigame_offer_hitreward_intro_level": 7,
   "minigame_offer_claw_intro_level": 11,
   "coin_multiplier_first_free": true,
-  "laser_free_until_level": 7,
+  "laser_free_until_level": 9,
   "booster_panel_first_level": 10,
   "booster_panel_first_gift": 1,
   "progress_chest_first_level": 7,
@@ -60,6 +60,8 @@
   "free_revives": 2,
   "guided_coin_revive_max_level": 10,
   "play_games_prompt_level": 6,
+  "first_bad_element_level": 8,
+  "laser_button_first_level": 8,
   "banner_enabled": true,
   "banner_disabled_screens": [],
   "max_ad_content_rating": "",
@@ -103,16 +105,82 @@
   "feedback_enabled": true,
   "feedback_email": "sojitramanav20@gmail.com",
   "placements": [
-    { "id": "Free_Rewards_Rewarded", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 20, "daily_cap": 0 },
-    { "id": "MINIGAMES_HITREWARDS_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 10, "daily_cap": 0 },
-    { "id": "MINIGAMES_CLAWMACHINE_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 10, "daily_cap": 0 },
-    { "id": "CHEST_TIME_SKIP_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 5, "daily_cap": 0 },
-    { "id": "GET_MORE_LIFE_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 5, "daily_cap": 0 },
-    { "id": "BOOSTER_PURCHASE_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 5, "daily_cap": 0 },
-    { "id": "LASER_BOOSTER_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 0, "daily_cap": 0 },
-    { "id": "LEVEL_COIN_MULTIPLIER_REWARDED", "enabled": true, "format": "rewarded", "frequency_cap_seconds": 0, "daily_cap": 0 },
-    { "id": "level_complete_interstitial", "enabled": true, "format": "interstitial", "frequency_cap_seconds": 0, "daily_cap": 25 },
-    { "id": "level_failed_interstitial", "enabled": true, "format": "interstitial", "frequency_cap_seconds": 0, "daily_cap": 10 },
-    { "id": "game_to_home_interstitial", "enabled": true, "format": "interstitial", "frequency_cap_seconds": 0, "daily_cap": 10 }
+    {
+      "id": "Free_Rewards_Rewarded",
+      "enabled": true,
+      "format": "rewarded",
+      "frequency_cap_seconds": 20,
+      "daily_cap": 0
+    },
+    {
+      "id": "MINIGAMES_HITREWARDS_REWARDED",
+      "enabled": true,
+      "format": "rewarded",
+      "frequency_cap_seconds": 10,
+      "daily_cap": 0
+    },
+    {
+      "id": "MINIGAMES_CLAWMACHINE_REWARDED",
+      "enabled": true,
+      "format": "rewarded",
+      "frequency_cap_seconds": 10,
+      "daily_cap": 0
+    },
+    {
+      "id": "CHEST_TIME_SKIP_REWARDED",
+      "enabled": true,
+      "format": "rewarded",
+      "frequency_cap_seconds": 5,
+      "daily_cap": 0
+    },
+    {
+      "id": "GET_MORE_LIFE_REWARDED",
+      "enabled": true,
+      "format": "rewarded",
+      "frequency_cap_seconds": 5,
+      "daily_cap": 0
+    },
+    {
+      "id": "BOOSTER_PURCHASE_REWARDED",
+      "enabled": true,
+      "format": "rewarded",
+      "frequency_cap_seconds": 5,
+      "daily_cap": 0
+    },
+    {
+      "id": "LASER_BOOSTER_REWARDED",
+      "enabled": true,
+      "format": "rewarded",
+      "frequency_cap_seconds": 0,
+      "daily_cap": 0
+    },
+    {
+      "id": "LEVEL_COIN_MULTIPLIER_REWARDED",
+      "enabled": true,
+      "format": "rewarded",
+      "frequency_cap_seconds": 0,
+      "daily_cap": 0
+    },
+    {
+      "id": "level_complete_interstitial",
+      "enabled": true,
+      "format": "interstitial",
+      "frequency_cap_seconds": 0,
+      "daily_cap": 25
+    },
+    {
+      "id": "level_failed_interstitial",
+      "enabled": true,
+      "format": "interstitial",
+      "frequency_cap_seconds": 0,
+      "daily_cap": 10
+    },
+    {
+      "id": "game_to_home_interstitial",
+      "enabled": true,
+      "format": "interstitial",
+      "frequency_cap_seconds": 0,
+      "daily_cap": 10
+    }
   ]
 }
