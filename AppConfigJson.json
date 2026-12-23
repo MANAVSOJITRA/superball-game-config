@@ -61,7 +61,7 @@
   "guided_coin_revive_max_level": 10,
   "play_games_prompt_level": 6,
   "first_bad_element_level": 8,
-  "laser_button_first_level": 8,
+  "laser_button_first_level": 4,
   "home_chest_first_win_level": 7,
   "banner_enabled": true,
   "banner_disabled_screens": [],
